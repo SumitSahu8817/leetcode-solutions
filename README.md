@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0641-design-circular-deque](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0641-design-circular-deque/) | Medium |
+| [0695-max-area-of-island](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0731-my-calendar-ii](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0731-my-calendar-ii/) | Medium |
 | [0733-flood-fill](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0835-image-overlap) |
@@ -309,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0221-maximal-square](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0221-maximal-square/) | Medium |
 | [0419-battleships-in-a-board](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0419-battleships-in-a-board/) | Medium |
 | [0498-diagonal-traverse](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0498-diagonal-traverse/) | Medium |
+| [0695-max-area-of-island](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0835-image-overlap) |
 | [0909-snakes-and-ladders](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0909-snakes-and-ladders) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0623-add-one-row-to-tree](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0623-add-one-row-to-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0652-find-duplicate-subtrees](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0652-find-duplicate-subtrees/) | Medium |
+| [0695-max-area-of-island](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0814-binary-tree-pruning](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0814-binary-tree-pruning/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0872-leaf-similar-trees) |
@@ -357,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0623-add-one-row-to-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0695-max-area-of-island](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0909-snakes-and-ladders](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0909-snakes-and-ladders) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
@@ -367,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/SumitSahu8817/leetcode-solutions/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/SumitSahu8817/leetcode-solutions/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
